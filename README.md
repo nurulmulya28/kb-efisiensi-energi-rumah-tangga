@@ -1,12 +1,12 @@
 # Klasifikasi Efisiensi Energi Rumah Tangga (UAS Kecerdasan Buatan)
 
 Mata kuliah Kecerdasan Buatan (EEA63032), Proyek Final (UAS).
-Nama: [ISI NAMA] | NIM: [ISI NIM]
+Nama: Nurul Mulya Azahra | NIM: E1E125095
 
 Judul proyek: Sistem Cerdas Klasifikasi Efisiensi Energi Rumah Tangga Menggunakan HistGradientBoosting dan Explainable Boosting Machine serta Certainty Factor.
 
 ## 1. Masalah
-Penghuni rumah jarang tahu apakah pemakaian listrik rumahnya tergolong hemat atau boros, dan jarang tahu tindakan apa yang bisa menurunkannya. Proyek ini membangun sistem yang menerima kondisi rumah (suhu, penggunaan AC dan lampu, jumlah penghuni, dan lainnya), mengklasifikasikannya ke kelas Efisien, Sedang, atau Boros, lalu memberi rekomendasi tindakan beserta tingkat keyakinannya. Pengguna sasarannya adalah penghuni rumah tangga. [ISI: sesuaikan paragraf ini dengan rumusan masalah yang sudah disetujui dosen]
+Penghuni rumah jarang tahu apakah pemakaian listrik rumahnya tergolong hemat atau boros, dan jarang tahu tindakan apa yang bisa menurunkannya. Proyek ini membangun sistem yang menerima kondisi rumah (suhu, penggunaan AC dan lampu, jumlah penghuni, dan lainnya), mengklasifikasikannya ke kelas Efisien, Sedang, atau Boros, lalu memberi rekomendasi tindakan beserta tingkat keyakinannya. Pengguna sasarannya adalah penghuni rumah tangga. Data yang dibutuhkan adalah data pemakaian energi per jam beserta kondisi rumah, dan penelitian ini memakai dataset sintetis publik sebagai prototipe.
 
 ## 2. Sistem
 | No | Komponen | Isi | Lokasi |
